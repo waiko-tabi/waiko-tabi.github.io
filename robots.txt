@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://waiko-tabi.github.io/sitemap.xml
